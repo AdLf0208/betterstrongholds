@@ -1,0 +1,10 @@
+{
+  "horizon:enhanced_terrain_adaptation": {
+    "kernel_size": 24,
+    "kernel_distance": 24,
+    "top": "bury",
+    "bottom": "bury",
+    "rigid_junctions": true,
+    "inflate": true
+  }
+}

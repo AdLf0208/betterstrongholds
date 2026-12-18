@@ -18,11 +18,12 @@
   "max_y": 60,
   "spawn_overrides": {},
   "liquid_settings": "ignore_waterlogging",
-  "enhanced_terrain_adaptation": {
-    "type": "yungsapi:custom",
+  "horizon:enhanced_terrain_adaptation": {
     "kernel_size": 24,
     "kernel_distance": 24,
     "top": "bury",
-    "bottom": "bury"
+    "bottom": "bury",
+    "rigid_junctions": true,
+    "inflate": true
   }
 }
