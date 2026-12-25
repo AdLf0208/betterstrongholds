@@ -1,6 +1,106 @@
 {
   "processors": [
     {
+      "processor_type": "horizon:pick",
+      "block": "minecraft:gray_wall_banner",
+      "keep_properties": true,
+      "picks": [
+        {
+          "below": 0.33333334,
+          "state": {
+            "id": "minecraft:magenta_wall_banner"
+          },
+          "nbt": {
+            "id": "minecraft:banner",
+            "patterns": [
+              {
+                "pattern": "minecraft:small_stripes",
+                "color": "white"
+              },
+              {
+                "pattern": "minecraft:stripe_top",
+                "color": "black"
+              },
+              {
+                "pattern": "minecraft:half_horizontal_bottom",
+                "color": "black"
+              },
+              {
+                "pattern": "minecraft:border",
+                "color": "black"
+              },
+              {
+                "pattern": "minecraft:stripe_middle",
+                "color": "black"
+              },
+              {
+                "pattern": "minecraft:stripe_center",
+                "color": "black"
+              }
+            ]
+          }
+        },
+        {
+          "below": 0.6666667,
+          "state": {
+            "id": "minecraft:black_wall_banner"
+          },
+          "nbt": {
+            "id": "minecraft:banner",
+            "patterns": [
+              {
+                "pattern": "minecraft:stripe_bottom",
+                "color": "gray"
+              },
+              {
+                "pattern": "minecraft:stripe_center",
+                "color": "black"
+              },
+              {
+                "pattern": "minecraft:half_horizontal",
+                "color": "gray"
+              },
+              {
+                "pattern": "minecraft:creeper",
+                "color": "black"
+              },
+              {
+                "pattern": "minecraft:skull",
+                "color": "black"
+              }
+            ]
+          }
+        },
+        {
+          "below": 1.0,
+          "state": {
+            "id": "minecraft:purple_wall_banner"
+          },
+          "nbt": {
+            "id": "minecraft:banner",
+            "patterns": [
+              {
+                "pattern": "minecraft:small_stripes",
+                "color": "magenta"
+              },
+              {
+                "pattern": "minecraft:bricks",
+                "color": "purple"
+              },
+              {
+                "pattern": "minecraft:curly_border",
+                "color": "magenta"
+              },
+              {
+                "pattern": "minecraft:border",
+                "color": "black"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
       "processor_type": "minecraft:rule",
       "rules": [
         {
