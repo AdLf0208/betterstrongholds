@@ -1,13 +1,23 @@
 # YUNG's Better Strongholds 5.1.3, carried from the ATM10 1.21.1 jar by
-# horizon-port-pack at the campaign pin 1d63e0a5 (Minecraft 26.3).
+# horizon-port-pack at the campaign pin ee172b7 (Minecraft 26.4.1).
 # Licence: LGPL-3.0-only (META-INF/neoforge.mods.toml: license = "LGPLv3");
 # the text travels in data/betterstrongholds/licence/ inside this package and
 # as LICENSE at the port root. Local use only until publishing is approved.
 id = "betterstrongholds"
 name = "YUNG's Better Strongholds"
-version = "0.2.0"
+version = "0.2.6"
 description = "A complete redesign of Minecraft's strongholds (worldgen data carry)"
 authors = ["YUNGNICKYOUNG", "Acarii"]
 api = "0.2"
 side = "both"
 capabilities = ["registries"]
+# Port record only - NOT shipped. The delivered package is built from
+# content/carry, whose horizon-mod.toml deliberately has no [native] section:
+# this is a content-only .hmod (registry kind = "mod"), and a [native]
+# section in the shipped manifest would make fetch reject it as a native
+# package. The section below records the campaign pin this package was
+# built, checked and proven at; do not build a package from this root manifest.
+[native]
+game = "26.4.1"
+horizon = "ee172b7b26ebc080a62d0914363e5e3c4de68c84"
+mixins = "4b21053b491513f3991272cca1898e39889de06c"

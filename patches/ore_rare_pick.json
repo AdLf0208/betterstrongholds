@@ -1,0 +1,27 @@
+{
+  "ore": {
+    "processor_type": "horizon:pick",
+    "block": "minecraft:nether_gold_ore",
+    "picks": [
+      { "below": 0.2,  "state": { "id": "minecraft:coal_ore" } },
+      { "below": 0.4,  "state": { "id": "minecraft:iron_ore" } },
+      { "below": 0.6,  "state": { "id": "minecraft:gold_ore" } },
+      { "below": 0.75, "state": { "id": "minecraft:lapis_ore" } },
+      { "below": 0.9,  "state": { "id": "minecraft:redstone_ore" } },
+      { "below": 0.95, "state": { "id": "minecraft:emerald_ore" } },
+      { "below": 1.0,  "state": { "id": "minecraft:diamond_ore" } }
+    ],
+    "default": { "state": { "id": "minecraft:coal_ore" } }
+  },
+  "rare": {
+    "processor_type": "horizon:pick",
+    "block": "minecraft:purpur_block",
+    "picks": [
+      { "below": 0.3, "state": { "id": "minecraft:iron_block" } },
+      { "below": 0.6, "state": { "id": "minecraft:quartz_block" } },
+      { "below": 0.9, "state": { "id": "minecraft:gold_block" } },
+      { "below": 1.0, "state": { "id": "minecraft:diamond_block" } }
+    ],
+    "default": { "state": { "id": "minecraft:iron_block" } }
+  }
+}

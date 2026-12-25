@@ -1,0 +1,95 @@
+[
+  {
+    "processor_type": "horizon:yung_pillar",
+    "target_block": {
+      "id": "minecraft:yellow_stained_glass"
+    },
+    "target_block_output": {
+      "entries": [
+        {
+          "blockState": {
+            "id": "minecraft:mossy_stone_bricks"
+          },
+          "probability": 0.3
+        },
+        {
+          "blockState": {
+            "id": "minecraft:cracked_stone_bricks"
+          },
+          "probability": 0.2
+        },
+        {
+          "blockState": {
+            "id": "minecraft:infested_stone_bricks"
+          },
+          "probability": 0.05
+        }
+      ],
+      "defaultBlockState": {
+        "id": "minecraft:stone_bricks"
+      }
+    },
+    "pillar_states": {
+      "entries": [
+        {
+          "blockState": {
+            "id": "minecraft:mossy_stone_bricks"
+          },
+          "probability": 0.3
+        },
+        {
+          "blockState": {
+            "id": "minecraft:cracked_stone_bricks"
+          },
+          "probability": 0.2
+        },
+        {
+          "blockState": {
+            "id": "minecraft:infested_stone_bricks"
+          },
+          "probability": 0.05
+        }
+      ],
+      "defaultBlockState": {
+        "id": "minecraft:stone_bricks"
+      }
+    }
+  },
+  {
+    "processor_type": "horizon:yung_pillar",
+    "target_block": {
+      "id": "minecraft:orange_stained_glass"
+    },
+    "target_block_output": {
+      "entries": [],
+      "defaultBlockState": {
+        "id": "minecraft:cyan_terracotta"
+      }
+    },
+    "pillar_states": {
+      "entries": [
+        {
+          "blockState": {
+            "id": "minecraft:mossy_stone_bricks"
+          },
+          "probability": 0.3
+        },
+        {
+          "blockState": {
+            "id": "minecraft:cracked_stone_bricks"
+          },
+          "probability": 0.2
+        },
+        {
+          "blockState": {
+            "id": "minecraft:infested_stone_bricks"
+          },
+          "probability": 0.05
+        }
+      ],
+      "defaultBlockState": {
+        "id": "minecraft:stone_bricks"
+      }
+    }
+  }
+]
